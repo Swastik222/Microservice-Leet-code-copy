@@ -1,0 +1,6 @@
+{
+  "name": "Microservices Code Judge",
+  "description": "A scalable code execution platform showcasing microservices architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
